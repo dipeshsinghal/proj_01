@@ -1,0 +1,14 @@
+load("@rules_go//go:def.bzl", "go_binary", "go_library")
+
+go_library(
+    name = "thread1_lib",
+    srcs = ["main.go"],
+    importpath = "proj_01/go/thread1",
+    visibility = ["//visibility:private"],
+)
+
+go_binary(
+    name = "thread1",
+    embed = [":thread1_lib"],
+    visibility = ["//visibility:public"],
+)

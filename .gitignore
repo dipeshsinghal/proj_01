@@ -1,0 +1,8 @@
+# Bazel build outputs and symlinks
+/bazel-*
+
+# Optional: Convenience symlinks if you use specific custom names
+/bazel-bin
+/bazel-out
+/bazel-testlogs
+/bazel-genfiles
